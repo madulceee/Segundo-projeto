@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nome{
+    color: #657eff;
+    background-color: #0000ff;
+    padding: 10px;
+    font-size: 130px;
+    margin-block: 5px;
+    text-align: center;
+}
+.Nome{
+    color: #4d005b;
+    background-color: #d80adc;
+    padding: 10px;
+    font-size: 130px;
+    margin-block: 5px;
+     text-align: center;
+}
+.nomee{
+    color: #631a1a;
+    background-color: #2a1b1b;
+    padding: 10px;
+    font-size: 130px;
+    margin-block: 5px;
+     text-align: center;
+}
+.dulce{
+    color: #7300ff;
+    background-color: #32006f;
+    padding: 10px;
+    font-size: 130px;
+    margin-block: 5px;
+     text-align: center;
+}
+body{
+    background-color: #000000;
+}
